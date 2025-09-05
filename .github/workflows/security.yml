@@ -1,0 +1,11 @@
+name: Security Scan
+on:
+  push:
+    branches:
+      - main
+jobs:
+  security:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      # Add security scan steps here

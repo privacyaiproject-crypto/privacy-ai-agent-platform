@@ -1,0 +1,26 @@
+{
+  "FastAPI Endpoint": {
+    "prefix": "fastapi-endpoint",
+    "body": [
+      "@router.get('/${1:path}')",
+      "async def ${2:handler}():",
+      "    return {\"message\": \"Hello, World!\"}"
+    ],
+    "description": "Create a FastAPI GET endpoint"
+  },
+  "React Component": {
+    "prefix": "react-component",
+    "body": [
+      "import React from 'react';",
+      "",
+      "const ${1:ComponentName} = () => {",
+      "  return (",
+      "    <div>${2:content}</div>",
+      "  );",
+      "};",
+      "",
+      "export default ${1:ComponentName};"
+    ],
+    "description": "Create a React functional component"
+  }
+}

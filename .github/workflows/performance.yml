@@ -1,0 +1,11 @@
+name: Performance Test
+on:
+  push:
+    branches:
+      - main
+jobs:
+  performance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      # Add performance test steps here

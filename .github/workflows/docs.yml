@@ -1,0 +1,11 @@
+name: Docs Update
+on:
+  push:
+    paths:
+      - 'docs/**'
+jobs:
+  docs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      # Add documentation update steps here

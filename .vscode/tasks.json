@@ -1,0 +1,26 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Backend API",
+      "type": "shell",
+      "command": "uvicorn apps/api/app/main.py --reload",
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Run Dashboard",
+      "type": "shell",
+      "command": "npm start --prefix apps/dashboard",
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Run Widget",
+      "type": "shell",
+      "command": "npm start --prefix apps/widget",
+      "group": "build",
+      "problemMatcher": []
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Python: FastAPI",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/apps/api/app/main.py",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Node: Dashboard",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/apps/dashboard/src/main.tsx",
+      "cwd": "${workspaceFolder}/apps/dashboard",
+      "runtimeExecutable": "node",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Node: Widget",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/apps/widget/src/main.tsx",
+      "cwd": "${workspaceFolder}/apps/widget",
+      "runtimeExecutable": "node",
+      "console": "integratedTerminal"
+    }
+  ]
+}
